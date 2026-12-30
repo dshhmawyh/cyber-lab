@@ -1,0 +1,5 @@
+backup-*.tar.gz
+reports/report-*.txt
+scans/
+*.tmp
+reports/*.txt

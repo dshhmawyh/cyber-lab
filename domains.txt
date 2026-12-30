@@ -1,0 +1,7 @@
+example.com
+google.com
+cloudflare.com
+github.com
+wikipedia.org
+duckduckgo.com
+bbc.com
