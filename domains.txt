@@ -5,3 +5,4 @@ github.com
 wikipedia.org
 duckduckgo.com
 bbc.com
+cloudflare.com
