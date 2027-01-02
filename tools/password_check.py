@@ -1,4 +1,5 @@
-COMMON = ["password", "12345678", "qwerty123", "letmein1", "admin123"]
+with open("data/common.txt") as f:
+    COMMON = [line.strip() for line in f]
 
 def check(p):
     if p.lower() in COMMON:
