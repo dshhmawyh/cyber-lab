@@ -1,4 +1,8 @@
+COMMON = ["password", "12345678", "qwerty123", "letmein1", "admin123"]
+
 def check(p):
+    if p.lower() in COMMON:
+        return "Weak"
     score = 0
     if len(p) >= 8:
         score = score + 1
